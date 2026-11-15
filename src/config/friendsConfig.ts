@@ -856,4 +856,14 @@ export const friendsConfig: FriendConfigItem[] = [
     recommended: false,
     sort: 82,
   },
+  {
+    name: "萌站Zz",
+    url: "https://www.moezzz.com/",
+    description: "生活小记录",
+    avatar: "https://www.moezzz.com/favicon.png",
+    type: "一些好朋友~",
+    screenshot: "https://www.moezzz.com/templates/fomalhaut/screenshot.png",
+    recommended: false,
+    sort: 83,
+  },
 ];

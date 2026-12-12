@@ -866,4 +866,14 @@ export const friendsConfig: FriendConfigItem[] = [
     recommended: false,
     sort: 83,
   },
+  {
+    name: "南风未起",
+    url: "https://lbool.site",
+    description: "君子敬其在己者，而不慕其在天者，是以日进也",
+    avatar: "https://lbool.site/assets/about/head.jpg",
+    type: "一些好朋友~",
+    screenshot: "",
+    recommended: false,
+    sort: 84,
+  },
 ];
